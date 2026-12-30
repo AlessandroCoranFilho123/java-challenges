@@ -36,8 +36,8 @@ java-challenges/
 | Paradigmas               |     0      |    216    |    0%     |
 | Grafos                   |     0      |    277    |    0%     |
 | Geometria Computacional  |     0      |    83     |    0%     |
-| SQL                      |     0      |    51     |    0%     |
-| **Total**                |   **21**   | **2.423** | **0,87%** |
+| SQL                      |     1      |    51     |   1,96%   |
+| **Total**                |   **22**   | **2.423** | **0,90%** |
 
 ---
 

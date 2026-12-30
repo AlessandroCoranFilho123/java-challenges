@@ -1,7 +1,5 @@
 # 2602 - Select Básico
 
----
-
 ## Desafio
 
 Sua empresa está fazendo um levantamento de quantos clientes estão cadastrados nos estados, porém, faltou levantar os dados do estado do Rio Grande do Sul.
